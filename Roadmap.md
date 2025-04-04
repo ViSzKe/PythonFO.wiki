@@ -1,8 +1,7 @@
 # Upcoming releases:
-## v0.4.0-alpha
-* `faster-whisper` speech recognition API will be added.
+## v1.0.0
+* A better speech recognition API will be added.
+* The app will be standalone, a Python environment and all dependencies will be included in the package.
 
-# Long-term plans:
-## v1.0.0 release:
-* The app will be a standalone package, i.e. a venv + dependencies will be included, or automatically installed by a script.
+# Long-term plans
 * More aircraft and commands will be supported.
